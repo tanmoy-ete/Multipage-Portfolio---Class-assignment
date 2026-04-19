@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects – Tanmoy Debnath</title>
+  <meta name="description" content="Projects and work experience by Alex Rivera." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">Tanmoy</a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+
+  <main>
+    <div class="page-header fade-in">
+      <div class="divider"></div>
+      <h1 class="section-title">My <span>Projects</span></h1>
+      <p class="section-subtitle">A selection of things I've built — from experiments to production apps.</p>
+    </div>
+
+    <section class="section" aria-label="Projects">
+
+      <div class="projects-grid">
+
+        <article class="card project-card fade-in">
+          
+          <h3>NeuroVox- A Wearable AI Based sEMG Interface for Silent Speech Subvocal Voice Generation</h3>
+          <p>
+            A wearable device that uses surface electromyography (sEMG) sensors to capture silent speech muscle activity and generates natural-sounding voice output using a custom-trained neural network. The system consists of a handmade device with 3 sEMG electrodes, a microcontroller for signal processing, and a desktop for real-time audio synthesis. The neural network is trained on a dataset of paired sEMG signals and spoken words, enabling it to accurately predict intended speech even in noisy environments. This project had been the top project in the annual project fair in ETE.
+          </p>
+          <div class="project-tools" aria-label="Technologies used">
+            <span class="tag">Signal Processing</span>
+            <span class="tag">Deep Learning</span>
+            <span class="tag">Python</span>
+            <span class="tag">Feature Engineering</span>
+            <span class="tag">Hardware Design</span>
+          </div>
+        </article>
+
+        
+        <article class="card project-card fade-in">
+          
+          <h3>TeleMind- A Mental Health Monitoring and Consultaion Platform</h3>
+          <p>
+            A full-stack web application designed to provide mental health monitoring and consultation services. The platform allows users to track their mood and mental well-being through some medical-suggested FAQs. It also offers a secure consultant system for users to connect with licensed therapists for virtual consultations. The backend is built with Node.js, providing a mongodb database for data management, while the frontend is developed using React for a responsive and user-friendly interface. The application also includes data visualization tools to help users understand their mental health trends over time.
+          </p>
+          <div class="project-tools" aria-label="Technologies used">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">React Js</span>
+            <span class="tag">SVG</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Mongodb</span>
+          </div>
+          <div class="project-links">
+            <a href="https://telemindfrontend.netlify.app/" class="project-link" aria-label="View DataPulse live demo">
+              <span>↗</span> Live Demo
+            </a>
+            <a href="https://github.com/tanmoy-ete/TeleMind_Frontend" class="project-link" aria-label="View DataPulse source code">
+              <span>⌥</span> Source Code
+            </a>
+          </div>
+        </article>
+
+    
+        <article class="card project-card fade-in">
+          
+          <h3>Modern Responsive Portfolio Website( demo 1)</h3>
+          <p>
+           A modern, responsive portfolio website built with HTML, CSS, and JavaScript. The design features a clean layout with smooth animations and interactive elements. The homepage includes an introduction section, a showcase of projects with detailed descriptions and technology tags, and a contact form for inquiries. The website is optimized for performance and accessibility, ensuring a seamless experience across all devices. It also incorporates a dark mode toggle for user preference.
+          </p>
+          <div class="project-tools" aria-label="Technologies used">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React Js</span>
+          </div>
+          <div class="project-links">
+            <a href="https://silver-alpaca-a44723.netlify.app/" class="project-link" aria-label="View TalkSpace live demo">
+              <span>↗</span> Live Demo
+            </a>
+            <a href="https://github.com/tanmoy-ete/Demo-portfolio1" class="project-link" aria-label="View TalkSpace source code">
+              <span>⌥</span> Source Code
+            </a>
+          </div>
+        </article>
+
+      
+        <article class="card project-card fade-in">
+          
+          <h3>Modern Responsive Portfolio Website( demo 2)</h3>
+          <p>
+            A modern, responsive portfolio website built with HTML, CSS, and JavaScript. The design features a clean layout with smooth animations and interactive elements. The homepage includes an introduction section, a showcase of projects with detailed descriptions and technology tags, and a contact form for inquiries. The website is optimized for performance and accessibility, ensuring a seamless experience across all devices. It also incorporates a dark mode toggle for user preference.
+          </p>
+         <div class="project-tools" aria-label="Technologies used">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React Js</span>
+          </div>
+          <div class="project-links">
+            <a href="https://poetic-conkies-4835e0.netlify.app/" class="project-link" aria-label="View SkyLens live demo">
+              <span>↗</span> Live Demo
+            </a>
+            <a href="https://github.com/tanmoy-ete/Demo-Portfolio-2" class="project-link" aria-label="View SkyLens source code">
+              <span>⌥</span> Source Code
+            </a>
+          </div>
+        </article>
+
+       
+        <article class="card project-card fade-in">
+          
+          <h3>Clone Demo Frontend Website</h3>
+          <p>
+            A modern, responsive clone website of As-Sunnah Foundation built with HTML, CSS, and JavaScript. The design features a clean layout with smooth animations and interactive elements. The homepage includes an introduction section, a showcase of projects with detailed descriptions and technology tags, and a contact form for inquiries. The website is optimized for performance and accessibility, ensuring a seamless experience across all devices. 
+          </p>
+          <div class="project-tools" aria-label="Technologies used">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React Js</span>
+          </div>
+          <div class="project-links">
+            <a href="https://ngofound.netlify.app/" class="project-link" aria-label="View FlowBoard live demo">
+              <span>↗</span> Live Demo
+            </a>
+            <a href="https://github.com/tanmoy-ete/Foundation" class="project-link" aria-label="View FlowBoard source code">
+              <span>⌥</span> Source Code
+            </a>
+          </div>
+        </article>
+
+   
+        <article class="card project-card fade-in">
+          
+          <h3>Movie Mania – A Movie Download Website with Proper Recommendations</h3>
+          <p>
+            A movie download website that provides users with a wide selection of movies to download, along with personalized recommendations based on their viewing content and preferences. The website features a user-friendly interface where users can browse through different genres, search for specific movies, and read reviews. The recommendation system uses machine learning algorithms to analyze user behavior and suggest movies that align with their tastes. Additionally, the website ensures secure and fast downloads, making it a go-to platform for movie enthusiasts.
+          </p>
+          <div class="project-tools" aria-label="Technologies used">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Python</span>
+            <span class="tag">Django</span>
+          </div>
+          <div class="project-links">
+            <a href="https://movie-mania-er9s.onrender.com/" class="project-link" aria-label="View CodeMentor live demo">
+              <span>↗</span> Live Demo
+            </a>
+            <a href="https://github.com/tanmoy-ete/Movie-Mania" class="project-link" aria-label="View CodeMentor source code">
+              <span>⌥</span> Source Code
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="footer-logo">Tanmoy</a>
+      <p class="footer-copy">
+        &copy; <span id="year">2026</span> <span>Tanmoy Debnath</span>. All rights reserved.
+      </p>
+      <div class="social-links" aria-label="Social links">
+        <a href="https://www.facebook.com/share/1AUMLWYFN1/" target='_blank' rel="noopener noreferrer" class="social-link" aria-label="FaceBook" >FB</a>
+        <a href="https://www.linkedin.com/in/tanmoy-debnath-0b0930322?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" aria-label="LinkedIn" target='_blank' rel="noopener noreferrer">LI</a>
+        <a href="https://github.com/tanmoy-ete" class="social-link" aria-label="GitHub" target='_blank' rel="noopener noreferrer">GH</a>
+        <a href="https://x.com/Tanmoy2204045" class="social-link" aria-label="Twitter" target='_blank' rel="noopener noreferrer">𝕏</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

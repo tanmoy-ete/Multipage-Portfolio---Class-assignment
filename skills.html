@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills – Tanmoy Debnath</title>
+  <meta name="description" content="Technical and soft skills of Alex Rivera." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+
+ 
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">Tanmoy</a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html" class="active">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  
+  <main>
+    <div class="page-header fade-in">
+      <div class="divider"></div>
+      <h1 class="section-title">My <span>Skills</span></h1>
+      <p class="section-subtitle">Technologies I work with and the competencies I bring to every project.</p>
+    </div>
+
+    <section class="section" aria-label="Skills">
+
+      <div class="skills-columns">
+
+<!-- Technical Skills -->
+<div class="fade-in">
+  <h3 class="skill-category-title">
+    Technical Skills
+  </h3>
+
+  <div class="tech-skills-grid" id="techSkillsContainer"></div>
+</div>
+
+        
+        <div class="fade-in">
+          <h3 class="skill-category-title">
+            Soft Skills
+          </h3>
+
+          <div class="soft-skills-grid">
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Problem Solving</div>
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Team Leadership</div>
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Communication</div>
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Time Management</div>
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Critical Thinking</div>
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Attention to Detail</div>
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Creativity</div>
+            <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Collaboration</div>
+          </div>
+
+          <div style="margin-top:2.5rem;">
+            <h3 class="skill-category-title">
+              Tools &amp; Platforms
+            </h3>
+            <div class="soft-skills-grid">
+              <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> VS Code</div>
+              <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Docker</div>
+              <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Netlify</div>
+              <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Render</div>
+              <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Figma</div>
+              <div class="soft-skill-item"><span class="soft-skill-dot" aria-hidden="true"></span> Postman</div>
+            
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      
+
+    </section>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="footer-logo">Tanmoy</a>
+      <p class="footer-copy">
+        &copy; <span id="year">2026</span> <span>Tanmoy Debnath</span>. All rights reserved.
+      </p>
+      <div class="social-links" aria-label="Social links">
+        <a href="https://www.facebook.com/share/1AUMLWYFN1/" target='_blank' rel="noopener noreferrer" class="social-link" aria-label="FaceBook" >FB</a>
+        <a href="https://www.linkedin.com/in/tanmoy-debnath-0b0930322?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" aria-label="LinkedIn" target='_blank' rel="noopener noreferrer">LI</a>
+        <a href="https://github.com/tanmoy-ete" class="social-link" aria-label="GitHub" target='_blank' rel="noopener noreferrer">GH</a>
+        <a href="https://x.com/Tanmoy2204045" class="social-link" aria-label="Twitter" target='_blank' rel="noopener noreferrer">𝕏</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
